@@ -1,8 +1,8 @@
 import { test, expect } from '@playwright/test';
 
-/* ==============================
-   1️⃣ Valid Login Test
-============================== */
+
+   1.//️Valid Login Test
+
 test('Valid Login Test', async ({ page }) => {
   await page.goto('https://practicetestautomation.com/practice-test-login/');
   await page.fill('#username', 'student');
@@ -12,9 +12,9 @@ test('Valid Login Test', async ({ page }) => {
 });
 
 
-/* ==============================
-   2️⃣ Invalid Login Test
-============================== */
+
+   //2.️Invalid Login Test
+
 test('Invalid Login Test', async ({ page }) => {
   await page.goto('https://practicetestautomation.com/practice-test-login/');
   await page.fill('#username', 'wrong');
@@ -24,18 +24,17 @@ test('Invalid Login Test', async ({ page }) => {
 });
 
 
-/* ==============================
-   3️⃣ Navigation Test
-============================== */
+
+   //3.Navigation Test
+
 test('Navigation Test', async ({ page }) => {
   await page.goto('https://example.com');
   await expect(page).toHaveTitle(/Example Domain/);
 });
 
 
-/* ==============================
-   4️⃣ Form Submission Test
-============================== */
+
+   //4.️Form Submission Test
 test('Form Submission Test', async ({ page }) => {
   await page.goto('https://demoqa.com/text-box');
   await page.fill('#userName', 'Amitha');
@@ -45,9 +44,9 @@ test('Form Submission Test', async ({ page }) => {
 });
 
 
-/* ==============================
-   5️⃣ Page Title Test
-============================== */
+
+   5.Page Title Test
+
 test('Page Title Test', async ({ page }) => {
   await page.goto('https://www.google.com');
   await expect(page).toHaveTitle(/Google/);
