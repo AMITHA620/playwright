@@ -12,9 +12,9 @@ test('Valid Login Test', async ({ page }) => {
 });
 
 
-
-   //2.Invalid Login Test
-
+/* ==============================
+   2️⃣ Invalid Login Test
+============================== */
 test('Invalid Login Test', async ({ page }) => {
   await page.goto('https://practicetestautomation.com/practice-test-login/');
   await page.fill('#username', 'wrong');
@@ -33,9 +33,9 @@ test('Navigation Test', async ({ page }) => {
 });
 
 
-
-   //4.Form Submission Test
-
+/* ==============================
+   4️⃣ Form Submission Test
+============================== */
 test('Form Submission Test', async ({ page }) => {
   await page.goto('https://demoqa.com/text-box');
   await page.fill('#userName', 'Amitha');
@@ -45,9 +45,9 @@ test('Form Submission Test', async ({ page }) => {
 });
 
 
-
-   //5.Page Title Test
-
+/* ==============================
+   5️⃣ Page Title Test
+============================== */
 test('Page Title Test', async ({ page }) => {
   await page.goto('https://www.google.com');
   await expect(page).toHaveTitle(/Google/);
